@@ -1,0 +1,32 @@
+// Global SCSS variables
+// Use these variables in any SCSS module via: `@use "@/app/styles/variables" as *;`
+
+// Colors
+$color-bg: #fafafa;
+$color-surface: #aecc12;
+$color-surface-focus: #93ac09;
+$color-border: #e4e4e7;
+$color-accent: #2563eb;
+$color-page: #382f22;
+$color-page: #3a3122;
+
+// Spacing
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$gap: 20px;
+
+// Radius
+$radius-sm: 6px;
+$radius-md: 8px;
+
+// Layout
+$container-width: 1350px;
+$sidebar-width: 300px; // note: previously was 200px in early version; current code uses 300px
+
+// Typography
+$font-family-base: 'Pixel Operator', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif;
+$font-size-base: 16px;

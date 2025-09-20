@@ -1,0 +1,19 @@
+{
+  "sidebar.title": "Sidebar",
+  "sidebar.link1": "Link 1",
+  "sidebar.link2": "Link 2",
+  "sidebar.link3": "Link 3",
+  "content.title": "Content",
+  "content.p1": "This is the primary content area. It takes the remaining space after the 200px sidebar and the 25px gap.",
+  "content.p2": "Layout spec: container width 1350px, sidebar 200px, gap 25px, content the rest.",
+  "lang.es": "Spanish",
+  "lang.en": "English",
+  "lang.toggle": "Language",
+  "editor.image": "Image",
+  "posts.title": "Posts",
+  "posts.create": "Create Post",
+  "posts.title.placeholder": "Title",
+  "posts.save": "Save",
+  "posts.list": "List",
+  "editor.placeholder": "Write something …"
+}

@@ -1,0 +1,92 @@
+@use "@/app/styles/variables" as *;
+
+.sidebar {
+  width: 250px;
+  background: $color-surface;
+  border-right: 2px solid $color-surface-focus;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 0 0 rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  padding: $space-6 $space-4;
+  border-bottom: 2px solid $color-surface-focus;
+}
+
+.title {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+}
+
+.nav {
+  flex: 1;
+  padding: $space-4 0;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  padding: $space-3 $space-4;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.2s;
+  border-left: 3px solid transparent;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  &.active {
+    background: $color-surface-focus;
+    border-left-color: darken($color-surface-focus, 20%);
+  }
+}
+
+.icon {
+  font-size: 18px;
+  margin-right: $space-3;
+  width: 24px;
+  text-align: center;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.footer {
+  padding: $space-4;
+  border-top: 2px solid $color-surface-focus;
+}
+
+.logoutButton {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: $space-3 $space-4;
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: $radius-sm;
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.5);
+  }
+
+  &:active {
+    background: rgba(255, 255, 255, 0.2);
+  }
+}

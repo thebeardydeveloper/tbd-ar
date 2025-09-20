@@ -1,0 +1,39 @@
+{
+  "posts": [
+    {
+      "id": "d6d14db5-146d-4a38-a18c-d9643cc68052",
+      "slug": "d6d14db5-146d-4a38-a18c-d9643cc68052",
+      "title_es": "testtote ",
+      "title_en": "",
+      "content_es": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"test\"}]}]}",
+      "content_en": "{\"type\":\"doc\",\"content\":[]}",
+      "status": "published",
+      "coverImageUrl": null,
+      "createdAt": "2025-09-14T03:02:27.086Z",
+      "updatedAt": "2025-09-14T23:51:13.578Z",
+      "type": "noticias"
+    },
+    {
+      "id": "54468820-f3b9-4675-8dcc-c5589705213f",
+      "slug": "54468820-f3b9-4675-8dcc-c5589705213f",
+      "title_es": "testss",
+      "title_en": "",
+      "content_es": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"test\"}]}]}",
+      "content_en": "{\"type\":\"doc\",\"content\":[]}",
+      "status": "published",
+      "coverImageUrl": null,
+      "createdAt": "2025-09-14T03:02:57.869Z",
+      "updatedAt": "2025-09-14T22:49:37.201Z",
+      "type": "tutorial"
+    }
+  ],
+  "comments": [],
+  "users": [
+    {
+      "id": "9f3ba2a7-c021-4d83-8e5f-2852f6389aa2",
+      "username": "admin",
+      "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+      "createdAt": "2025-09-14T03:24:08.767Z"
+    }
+  ]
+}

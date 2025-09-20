@@ -1,0 +1,25 @@
+@use "@/app/styles/variables" as *;
+
+.adminLayout {
+  display: flex;
+  min-height: 100vh;
+  background: $color-page;
+  font-family: $font-family-base;
+}
+
+.content {
+  flex: 1;
+  padding: $space-6;
+  overflow-y: auto;
+}
+
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-page;
+  font-family: $font-family-base;
+  color: #fff;
+  font-size: 18px;
+}

@@ -1,0 +1,42 @@
+@use "@/app/styles/variables" as *;
+
+.aside {
+  width: 100%;
+  background: $color-surface;
+  border-radius: $radius-md;
+  padding: $space-4;
+  box-sizing: border-box;
+  font-family: $font-family-base;
+}
+
+.title {
+  margin-top: 0;
+  font-size: $font-size-base;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: $space-1;
+}
+
+.link {
+  display: inline-block;
+  font-family: $font-family-base;
+  color: white;
+  padding: 3px 6px;
+  background-color: $color-surface-focus;
+  text-decoration: none;
+  border-radius: 3px;
+
+  &:hover {
+
+  }
+}
+
+.logoImage {
+  width: 100%;
+}
+

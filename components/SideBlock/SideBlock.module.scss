@@ -1,0 +1,33 @@
+@use "@/app/styles/variables" as *;
+
+.sideBlock {
+  box-shadow: 2px 2px 0 0 rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin-bottom: $space-4;
+  margin-top: $gap;
+}
+
+.tab {
+  background: $color-surface;
+  padding: $space-1 $space-3;
+  position: relative;
+  display: inline-block;
+  border-radius: $radius-sm $radius-sm 0 0;
+  margin-left: 10px;
+}
+
+.tabName {
+  color: #000;
+  font-family: $font-family-base;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.content {
+  background: $color-surface;
+  padding: $space-4;
+  color: #fff;
+  font-family: $font-family-base;
+  border-radius: 6px;
+}

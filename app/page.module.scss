@@ -1,0 +1,36 @@
+@use "@/app/styles/variables" as *;
+
+.main {
+  display: flex;
+  justify-content: center;
+  padding: $space-6;
+  font-family: $font-family-base;
+  background: $color-page;
+  background-image: url("/images/bg.png");
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.container {
+  width: $container-width;
+  display: grid;
+  grid-template-columns: $sidebar-width 1fr;
+  gap: $gap;
+  align-items: start;
+
+  .content {
+    flex: 1;
+    box-sizing: border-box;
+  }
+}
+
+.visuallyHiddenGap {
+  /* empty div used as grid gap placeholder for spec parity */
+}
+
+.contentTitle {
+  margin-top: 0;
+  font-size: 48px;
+  margin-bottom: 20px;
+  padding: 0;
+}

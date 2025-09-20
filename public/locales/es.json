@@ -1,0 +1,19 @@
+{
+  "sidebar.title": "Barra Lateral",
+  "sidebar.link1": "Enlace 1",
+  "sidebar.link2": "Enlace 2",
+  "sidebar.link3": "Enlace 3",
+  "content.title": "Contenido",
+  "content.p1": "Esta es el área de contenido principal. Ocupa el espacio restante después de la barra lateral de 200px y el espacio de 25px.",
+  "content.p2": "Especificación de diseño: ancho del contenedor 1350px, barra lateral 200px, separación 25px, el resto para el contenido.",
+  "lang.es": "Español",
+  "lang.en": "Inglés",
+  "lang.toggle": "Idioma",
+  "editor.image": "Imagen",
+  "posts.title": "Publicaciones",
+  "posts.create": "Crear publicación",
+  "posts.title.placeholder": "Título",
+  "posts.save": "Guardar",
+  "posts.list": "Listado",
+  "editor.placeholder": "Escribe algo …"
+}

@@ -1,0 +1,36 @@
+@use "./styles/variables" as *;
+
+/* Global styles moved from globals.css */
+@font-face {
+  font-family: 'Pixel Operator';
+  src: url('/fonts/pixel-operator/PixelOperator-Regular.woff2') format('woff2'),
+       url('/fonts/pixel-operator/PixelOperator-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Pixel Operator';
+  src: url('/fonts/pixel-operator/PixelOperator-Bold.woff2') format('woff2'),
+       url('/fonts/pixel-operator/PixelOperator-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body, #__next { height: 100%; }
+body {
+  margin: 0;
+  font-family: $font-family-base;
+}
+
+
+hr.separator {
+  width: 100%;
+  height: 2px;
+  margin-block: 20px;
+  border-top: 1px solid #7c910e;
+  border-right: 1px solid #7c910e;
+  border-bottom: 1px solid #c5e422;
+  border-left: 1px solid #c5e422;
+}

@@ -1,0 +1,25 @@
+@use "@/app/styles/variables" as *;
+
+.switcher {
+  display: inline-flex;
+  align-items: center;
+  font-family: $font-family-base;
+  gap: 8px;
+}
+
+.button {
+  appearance: none;
+  border: unset;
+  background: #ffffff;
+  color: #373c43;
+  padding: 2px 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: $font-family-base;
+  font-size: 16px;
+}
+
+.active {
+  background: #313539;
+  color: #ffffff;
+}
